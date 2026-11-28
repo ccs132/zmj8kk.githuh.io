@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="搭把手校园互助服务页面导航。">
+    <title>搭把手 · 页面导航</title>
+    <style>
+        :root {
+            color-scheme: light;
+            font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+            color: #23332d;
+            background: #f5f7f1;
+        }
+
+        body {
+            display: grid;
+            min-height: 100vh;
+            margin: 0;
+            place-items: center;
+        }
+
+        main {
+            width: min(42rem, calc(100% - 3rem));
+            padding: 2rem 0;
+        }
+
+        .page-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .page-top p {
+            margin: 0;
+            font-weight: 700;
+        }
+
+        h1 {
+            margin-bottom: 0.5rem;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+        }
+
+        p {
+            color: #5b6b63;
+            line-height: 1.7;
+        }
+
+        nav {
+            display: grid;
+            gap: 0.8rem;
+            margin-top: 2rem;
+        }
+
+        nav a {
+            padding: 1rem 1.2rem;
+            border: 1px solid #dce5dc;
+            border-radius: 0.8rem;
+            background: #fff;
+            color: inherit;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            border-color: #54856b;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="page-top">
+            <p>搭把手 · CAMPUS HELPER</p>
+            <button class="language-toggle" type="button" aria-label="切换到英文">EN</button>
+        </div>
+        <h1>页面导航</h1>
+        <p>选择你想访问的页面：</p>
+        <nav aria-label="页面导航">
+            <a href="index.html">首页 · 发布与浏览互助需求</a>
+            <a href="about.html">平台介绍 · 了解服务理念与流程</a>
+            <a href="contact.html">联系我们 · 提交建议与反馈</a>
+        </nav>
+    </main>
+    <script src="bilingual.js"></script>
+</body>
+</html>
